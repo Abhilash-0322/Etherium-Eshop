@@ -1,6 +1,6 @@
-# ORBIT — Decentralized Commerce Landing Page
+# ORBIT — Decentralized Commerce
 
-Web3-styled ecommerce frontend with a real-time 3D hero (React Three Fiber + Bloom post-processing), 3D-tilt product cards, working cart, wallet-connect demo, countdown drops, and live activity feed.
+Web3-styled ecommerce with a real-time 3D hero (React Three Fiber + Bloom post-processing), 3D-tilt product cards, working cart, wallet-connect demo, countdown drops, and live activity feed.
 
 ## Run
 ```bash
